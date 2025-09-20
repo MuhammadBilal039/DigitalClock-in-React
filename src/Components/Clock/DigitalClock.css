@@ -1,0 +1,38 @@
+.container {
+   width: 300px;
+   padding: 20px;
+   border-radius: 10px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+   background-color: #000;
+}
+
+.container .main-heading {
+   color: crimson;
+   font-size: 40px;
+}
+
+.container h1 {
+   margin-block: 10px;
+   color: #fff;
+}
+
+.btns button {
+   padding: 6px 15px;
+   background-color: crimson;
+   color: #fff;
+   border-radius: 5px;
+   border: none;
+   margin: 10px 5px;
+   cursor: pointer;
+   font-size: 16px;
+   font-weight: 520;
+
+   &:hover {
+      scale: 1.1;
+      transition: all 1s ease;
+   }
+}
